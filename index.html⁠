@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Opening - Wang Lung Valley</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600&family=Noto+Serif+Thai:wght@300;400;600&display=swap');
+        body { font-family: 'Sarabun', sans-serif; background-color: #062615; }
+        .font-serif { font-family: 'Noto Serif Thai', serif; }
+        .gold-frame { border: 1px solid #cca753; box-shadow: 0 0 15px rgba(204, 167, 83, 0.2); }
+        .gold-text { color: #cca753; }
+        .bg-gradient { background: linear-gradient(145deg, #0a2e1b 0%, #061a0f 100%); }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+    <div class="max-w-sm w-full bg-gradient gold-frame rounded-xl p-8 text-center relative overflow-hidden">
+        <!-- Decorative Border -->
+        <div class="absolute top-2 left-2 right-2 bottom-2 border border-gold-500/30 rounded-lg pointer-events-none"></div>
+
+        <!-- Header -->
+        <h1 class="font-serif text-3xl text-white tracking-widest">WANG LUNG</h1>
+        <h2 class="font-serif text-4xl gold-text font-bold mt-1">VALLEY</h2>
+        <p class="text-stone-400 text-xs uppercase tracking-[0.3em] mt-4">Grand Opening Celebration</p>
+
+        <!-- Message -->
+        <div class="my-8">
+            <p class="font-serif text-lg text-stone-200">เรียนเชิญแขกผู้มีเกียรติ</p>
+            <p class="text-stone-400 text-sm mt-4 leading-relaxed">
+                ขอเรียนเชิญท่านร่วมเป็นเกียรติในงานเปิดตัวรีสอร์ทอย่างเป็นทางการ สัมผัสธรรมชาติขุนเขาและธารน้ำตก พร้อมกิจกรรมพิเศษและอาหารรสเลิศ
+            </p>
+        </div>
+
+        <!-- Details -->
+        <div class="space-y-4 text-stone-300 text-sm border-t border-b border-gold-500/20 py-6 mb-6">
+            <div class="flex flex-col">
+                <span class="gold-text font-bold">วันและเวลา</span>
+                <span>10 กรกฎาคม 2569 | 18:00 น. เป็นต้นไป</span>
+            </div>
+            <div class="flex flex-col">
+                <span class="gold-text font-bold">สถานที่</span>
+                <span>วังลุงวัลเล่ย์ ต.ทอนหงส์ อ.พรหมคีรี จ.นครศรีธรรมราช</span>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="space-y-3">
+            <a href="https://maps.app.goo.gl/example" class="block w-full py-3 border border-gold-500 text-gold-500 rounded hover:bg-gold-500 hover:text-black transition text-sm font-bold">
+                แผนที่ Google Maps
+            </a>
+            <button onclick="alert('ขอบคุณที่ตอบรับ เรายินดีที่ได้ต้อนรับท่าน!')" class="block w-full py-3 bg-gold-600 text-black rounded font-bold text-sm hover:bg-gold-500 transition">
+                ยืนยันการเข้าร่วมงาน
+            </button>
+        </div>
+    </div>
+</body>
+</html>
